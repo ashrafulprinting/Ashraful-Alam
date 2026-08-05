@@ -1,0 +1,612 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f8f9fc;
+    color:#222;
+    line-height:1.7;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+a{
+    text-decoration:none;
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+
+.navbar{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+    background:#ffffff;
+    z-index:999;
+    transition:.3s;
+}
+
+.navbar.shadow{
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.logo h2{
+    color:#0b3d91;
+    font-size:26px;
+    font-weight:700;
+}
+
+.nav-menu{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+.nav-link{
+    color:#333;
+    font-weight:500;
+    transition:.3s;
+}
+
+.nav-link:hover,
+.nav-link.active{
+    color:#0b3d91;
+}
+
+/* ===========================
+   DARK MODE BUTTON
+=========================== */
+
+#darkMode{
+    width:45px;
+    height:45px;
+    border:none;
+    border-radius:50%;
+    cursor:pointer;
+    background:#0b3d91;
+    color:#fff;
+    font-size:18px;
+}
+
+/* ===========================
+   HERO
+=========================== */
+
+.hero{
+    min-height:100vh;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    align-items:center;
+    gap:60px;
+    padding:120px 8%;
+}
+
+.welcome{
+    color:#0b3d91;
+    font-weight:700;
+    letter-spacing:4px;
+}
+
+.hero h1{
+    font-size:56px;
+    margin:15px 0;
+}
+
+.hero h2{
+    color:#0b3d91;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:18px;
+    color:#555;
+}
+
+.hero-buttons{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+    margin-top:35px;
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+.btn{
+    padding:14px 28px;
+    border-radius:50px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.primary{
+    background:#0b3d91;
+    color:#fff;
+}
+
+.primary:hover{
+    background:#062f70;
+}
+
+.secondary{
+    border:2px solid #0b3d91;
+    color:#0b3d91;
+}
+
+.secondary:hover{
+    background:#0b3d91;
+    color:#fff;
+}
+
+.youtube{
+    background:#ff0000;
+    color:#fff;
+}
+
+.youtube:hover{
+    opacity:.9;
+}
+
+/* ===========================
+   HERO IMAGE
+=========================== */
+
+.hero-image{
+    display:flex;
+    justify-content:center;
+}
+
+.hero-image img{
+    width:380px;
+    border-radius:25px;
+    box-shadow:0 20px 50px rgba(0,0,0,.2);
+}
+
+/* =====================================
+   ABOUT SECTION
+===================================== */
+
+.about{
+    padding:100px 8%;
+    background:#ffffff;
+}
+
+.section-title{
+    text-align:center;
+    font-size:40px;
+    color:#0b3d91;
+    margin-bottom:15px;
+}
+
+.section-subtitle{
+    text-align:center;
+    color:#666;
+    margin-bottom:50px;
+}
+
+.about-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+}
+
+.about-card{
+    background:#fff;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+    transition:.35s;
+}
+
+.about-card:hover{
+    transform:translateY(-10px);
+}
+
+.about-card h3{
+    color:#0b3d91;
+    margin-bottom:15px;
+}
+
+.about-card ul{
+    padding-left:20px;
+}
+
+.about-card li{
+    margin-bottom:10px;
+}
+
+/* =====================================
+   STATISTICS
+===================================== */
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:25px;
+    margin-top:60px;
+}
+
+.stat-box{
+    background:#0b3d91;
+    color:#fff;
+    text-align:center;
+    padding:35px;
+    border-radius:20px;
+}
+
+.stat-box h2{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+/* =====================================
+   EXPERIENCE
+===================================== */
+
+.experience{
+    padding:100px 8%;
+    background:#f8f9fc;
+}
+
+.timeline{
+    position:relative;
+    max-width:900px;
+    margin:60px auto;
+}
+
+.timeline::before{
+    content:"";
+    position:absolute;
+    left:30px;
+    top:0;
+    width:4px;
+    height:100%;
+    background:#0b3d91;
+}
+
+.timeline-item{
+    position:relative;
+    margin-left:80px;
+    margin-bottom:40px;
+    background:#fff;
+    padding:25px;
+    border-radius:18px;
+    box-shadow:0 12px 25px rgba(0,0,0,.08);
+}
+
+.timeline-item::before{
+    content:"";
+    position:absolute;
+    left:-63px;
+    top:28px;
+    width:20px;
+    height:20px;
+    background:#0b3d91;
+    border-radius:50%;
+}
+
+.timeline-item h3{
+    color:#0b3d91;
+}
+
+.timeline-item h4{
+    margin:8px 0;
+    color:#444;
+}
+
+.timeline-item span{
+    font-size:14px;
+    color:#888;
+}
+
+/* =====================================
+   SKILLS
+===================================== */
+
+.skills{
+    padding:100px 8%;
+    background:#ffffff;
+}
+
+.skill{
+    max-width:900px;
+    margin:auto;
+}
+
+.skill p{
+    font-weight:600;
+    margin-top:25px;
+}
+
+.progress{
+    height:12px;
+    background:#ddd;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.progress span{
+    display:block;
+    height:100%;
+    background:#0b3d91;
+    border-radius:20px;
+}
+
+/* =====================================
+   FADE ANIMATION
+===================================== */
+
+.fade-up{
+    opacity:0;
+    transform:translateY(50px);
+    transition:all .8s ease;
+}
+
+.fade-up.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* ===========================
+   EDUCATION
+=========================== */
+
+.education{
+    padding:100px 8%;
+    background:#f8f9fc;
+}
+
+.card{
+    max-width:900px;
+    margin:auto;
+    background:#fff;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+}
+
+.card h3{
+    color:#0b3d91;
+    margin-top:20px;
+}
+
+.card ul{
+    margin-top:15px;
+    padding-left:20px;
+}
+
+.card li{
+    margin-bottom:10px;
+}
+
+/* ===========================
+   YOUTUBE
+=========================== */
+
+.youtube{
+    padding:100px 8%;
+    text-align:center;
+    background:#ffffff;
+}
+
+.youtube p{
+    max-width:700px;
+    margin:20px auto 40px;
+    color:#555;
+}
+
+/* ===========================
+   CONTACT
+=========================== */
+
+.contact{
+    padding:100px 8%;
+    background:#f8f9fc;
+}
+
+.contact-box{
+    max-width:700px;
+    margin:auto;
+    background:#fff;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+}
+
+.contact-box p{
+    margin:20px 0;
+    font-size:18px;
+}
+
+.contact-box i{
+    color:#0b3d91;
+    width:30px;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer{
+    background:#0b3d91;
+    color:#fff;
+    text-align:center;
+    padding:30px;
+}
+
+/* ===========================
+   DARK MODE
+=========================== */
+
+body.dark-theme{
+    background:#111827;
+    color:#f3f4f6;
+}
+
+body.dark-theme .navbar,
+body.dark-theme .about,
+body.dark-theme .skills,
+body.dark-theme .youtube{
+    background:#1f2937;
+}
+
+body.dark-theme .experience,
+body.dark-theme .education,
+body.dark-theme .contact{
+    background:#111827;
+}
+
+body.dark-theme .about-card,
+body.dark-theme .timeline-item,
+body.dark-theme .card,
+body.dark-theme .contact-box{
+    background:#1f2937;
+    color:#f3f4f6;
+}
+
+body.dark-theme .nav-link{
+    color:#f3f4f6;
+}
+
+body.dark-theme .section-subtitle,
+body.dark-theme .hero p{
+    color:#d1d5db;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:992px){
+
+.hero{
+    grid-template-columns:1fr;
+    text-align:center;
+}
+
+.hero-image{
+    order:-1;
+}
+
+.hero-buttons{
+    justify-content:center;
+}
+
+.nav-menu{
+    gap:18px;
+}
+
+}
+
+@media(max-width:768px){
+
+.navbar{
+    flex-direction:column;
+    gap:15px;
+    padding:20px;
+}
+
+.nav-menu{
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.hero h1{
+    font-size:38px;
+}
+
+.section-title{
+    font-size:32px;
+}
+
+.timeline{
+    margin-left:10px;
+}
+
+.timeline-item{
+    margin-left:60px;
+}
+
+.timeline::before{
+    left:20px;
+}
+
+.timeline-item::before{
+    left:-52px;
+}
+
+.hero-image img{
+    width:280px;
+}
+
+.btn{
+    width:100%;
+    text-align:center;
+}
+
+.stats{
+    grid-template-columns:1fr;
+}
+
+.about-grid{
+    grid-template-columns:1fr;
+}
+
+}
+
+@media(max-width:480px){
+
+.hero{
+    padding-top:140px;
+}
+
+.hero h1{
+    font-size:30px;
+}
+
+.hero h2{
+    font-size:22px;
+}
+
+.hero p{
+    font-size:16px;
+}
+
+.section-title{
+    font-size:28px;
+}
+
+.logo h2{
+    font-size:22px;
+}
+
+}
